@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/crf_sp_estabelecimento-mcp",
+  "title": "Conselho Regional de Farmácia SP: Certidão de Regularidade de Estabelecimento",
+  "description": "Conselho Regional de Farmácia SP: Certificate de Regularidade de Estabelecimento, official-source lo",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/crf_sp_estabelecimento-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_crf_sp_estabelecimento"
+    }
+  ]
+}

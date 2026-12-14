@@ -1,0 +1,9 @@
+{
+  "_comment": "Cole em .vscode/mcp.json (workspace) OU Command Palette: 'MCP: Add Server' → HTTP → cole https://api.mcp.ai/p_crf_sp_estabelecimento.",
+  "servers": {
+    "crf_sp_estabelecimento": {
+      "type": "http",
+      "url": "https://api.mcp.ai/p_crf_sp_estabelecimento"
+    }
+  }
+}
